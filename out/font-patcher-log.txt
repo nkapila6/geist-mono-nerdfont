@@ -1,0 +1,30 @@
+DEBUG: GeistPixel-Circle.otf Patcher v3.4.0 (4.20.3) (ff 20251009)
+DEBUG: GeistPixel-Circle.otf Options ['/Users/nkapila6/Downloads/geist-font/GeistPixel/otf/GeistPixel-Circle.otf', '--debug', '3', '-s', '-c', '--codicons', '--fontawesome', '--fontlogos', '--material', '--octicons', '--pomicons', '--powerline', '--powerlineextra', '--powersymbols', '--weather', '--progressbars']
+DEBUG: GeistPixel-Circle.otf Naming mode 1
+DEBUG: GeistPixel-Circle.otf Monospace check: Panose is invalid ([0, 0, 0, 0, 0, 0, 0, 0, 0, 0]); glyph-width-mono False
+WARNING: GeistPixel-Circle.otf Sourcefont is not monospaced - forcing to monospace not advisable, results might be useless - offending char: 4D
+CRITICAL: GeistPixel-Circle.otf Font will not be patched! Give --mono (or -s) twice to force patching
+DEBUG: GeistPixel-Grid.otf Patcher v3.4.0 (4.20.3) (ff 20251009)
+DEBUG: GeistPixel-Grid.otf Options ['/Users/nkapila6/Downloads/geist-font/GeistPixel/otf/GeistPixel-Grid.otf', '--debug', '3', '-s', '-c', '--codicons', '--fontawesome', '--fontlogos', '--material', '--octicons', '--pomicons', '--powerline', '--powerlineextra', '--powersymbols', '--weather', '--progressbars']
+DEBUG: GeistPixel-Grid.otf Naming mode 1
+DEBUG: GeistPixel-Grid.otf Monospace check: Panose is invalid ([0, 0, 0, 0, 0, 0, 0, 0, 0, 0]); glyph-width-mono False
+WARNING: GeistPixel-Grid.otf Sourcefont is not monospaced - forcing to monospace not advisable, results might be useless - offending char: 4D
+CRITICAL: GeistPixel-Grid.otf Font will not be patched! Give --mono (or -s) twice to force patching
+DEBUG: GeistPixel-Line.otf Patcher v3.4.0 (4.20.3) (ff 20251009)
+DEBUG: GeistPixel-Line.otf Options ['/Users/nkapila6/Downloads/geist-font/GeistPixel/otf/GeistPixel-Line.otf', '--debug', '3', '-s', '-c', '--codicons', '--fontawesome', '--fontlogos', '--material', '--octicons', '--pomicons', '--powerline', '--powerlineextra', '--powersymbols', '--weather', '--progressbars']
+DEBUG: GeistPixel-Line.otf Naming mode 1
+DEBUG: GeistPixel-Line.otf Monospace check: Panose is invalid ([0, 0, 0, 0, 0, 0, 0, 0, 0, 0]); glyph-width-mono False
+WARNING: GeistPixel-Line.otf Sourcefont is not monospaced - forcing to monospace not advisable, results might be useless - offending char: 4D
+CRITICAL: GeistPixel-Line.otf Font will not be patched! Give --mono (or -s) twice to force patching
+DEBUG: GeistPixel-Square.otf Patcher v3.4.0 (4.20.3) (ff 20251009)
+DEBUG: GeistPixel-Square.otf Options ['/Users/nkapila6/Downloads/geist-font/GeistPixel/otf/GeistPixel-Square.otf', '--debug', '3', '-s', '-c', '--codicons', '--fontawesome', '--fontlogos', '--material', '--octicons', '--pomicons', '--powerline', '--powerlineextra', '--powersymbols', '--weather', '--progressbars']
+DEBUG: GeistPixel-Square.otf Naming mode 1
+DEBUG: GeistPixel-Square.otf Monospace check: Panose is invalid ([0, 0, 0, 0, 0, 0, 0, 0, 0, 0]); glyph-width-mono False
+WARNING: GeistPixel-Square.otf Sourcefont is not monospaced - forcing to monospace not advisable, results might be useless - offending char: 4D
+CRITICAL: GeistPixel-Square.otf Font will not be patched! Give --mono (or -s) twice to force patching
+DEBUG: GeistPixel-Triangle.otf Patcher v3.4.0 (4.20.3) (ff 20251009)
+DEBUG: GeistPixel-Triangle.otf Options ['/Users/nkapila6/Downloads/geist-font/GeistPixel/otf/GeistPixel-Triangle.otf', '--debug', '3', '-s', '-c', '--codicons', '--fontawesome', '--fontlogos', '--material', '--octicons', '--pomicons', '--powerline', '--powerlineextra', '--powersymbols', '--weather', '--progressbars']
+DEBUG: GeistPixel-Triangle.otf Naming mode 1
+DEBUG: GeistPixel-Triangle.otf Monospace check: Panose is invalid ([0, 0, 0, 0, 0, 0, 0, 0, 0, 0]); glyph-width-mono False
+WARNING: GeistPixel-Triangle.otf Sourcefont is not monospaced - forcing to monospace not advisable, results might be useless - offending char: 4D
+CRITICAL: GeistPixel-Triangle.otf Font will not be patched! Give --mono (or -s) twice to force patching
